@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:sem_project/pages/detail_page.dart';
+import 'package:sem_project/pages/home.dart';
 import 'package:sem_project/pages/onboarding.dart';
 
 void main() {
@@ -32,7 +34,9 @@ class MyApp extends StatelessWidget {
         // tested with just a hot reload.
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
-      home: Onboarding(),
+      // home: Home(),
+      // home: Onboarding(),
+      home: DetailPage(),
     );
   }
 }
